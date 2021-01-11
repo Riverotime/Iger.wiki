@@ -2,4 +2,4 @@
 
 ### Say Hi 👋
 
-- :bowtie: Builder
+- : Builder
